@@ -5,6 +5,10 @@
  - [Sausage, Peppers and Orzo - Everything Cooks in One Pan](./sausage-peppers-orzo.md)
  - [Roman Chicken](./roman-chicken.md)
 
+## Middle Eastern
+
+ - [Chicken Shawarma](./chicken-shawarma.md)
+
 ## Ideas
 
 Groups by Breakfast and Dinner
